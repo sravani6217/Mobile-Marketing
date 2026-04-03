@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: #020617;
+}
+
+.navbar a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(to right, #2563eb, #06b6d4);
+}
+
+.hero button {
+  padding: 10px 20px;
+  border: none;
+  background: black;
+  color: white;
+  cursor: pointer;
+}
+
+/* Services */
+.services {
+  padding: 50px;
+  text-align: center;
+}
+
+.service-box {
+  background: #1e293b;
+  margin: 15px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Features */
+.features {
+  padding: 50px;
+  text-align: center;
+}
+
+/* Contact */
+.contact {
+  padding: 50px;
+  text-align: center;
+  background: #020617;
+}
+
+.contact input,
+.contact textarea {
+  display: block;
+  width: 80%;
+  margin: 10px auto;
+  padding: 10px;
+}
+
+.contact button {
+  padding: 10px 20px;
+  background: #2563eb;
+  border: none;
+  color: white;
+}
